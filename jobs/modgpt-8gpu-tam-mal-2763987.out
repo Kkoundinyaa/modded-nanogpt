@@ -1,0 +1,911 @@
+Start: Sun Nov  2 03:34:38 AM EST 2025
+Job 2763987 on a[0003,0023]
+a0003:258590:258590 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to ^lo,docker0
+a0003:258590:258590 [0] NCCL INFO Bootstrap: Using em3:10.6.1.3<0>
+a0003:258590:258590 [0] NCCL INFO cudaDriverVersion 12040
+a0003:258590:258590 [0] NCCL INFO NCCL version 2.27.5+cuda12.9
+a0003:258590:258590 [0] NCCL INFO Comm config Blocking set to 1
+a0023:265433:265433 [0] NCCL INFO cudaDriverVersion 12040
+a0023:265433:265433 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to ^lo,docker0
+a0023:265433:265433 [0] NCCL INFO Bootstrap: Using em3:10.6.4.5<0>
+a0023:265433:265433 [0] NCCL INFO NCCL version 2.27.5+cuda12.9
+a0023:265433:265433 [0] NCCL INFO Comm config Blocking set to 1
+a0023:265433:265490 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so. 
+a0023:265433:265490 [0] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+a0003:258590:258642 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so. 
+a0003:258590:258642 [0] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+a0023:265433:265490 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to ^lo,docker0
+a0023:265433:265490 [0] NCCL INFO NET/IB : Using [0]mlx5_0:1/IB [RO]; OOB em3:10.6.4.5<0>
+a0023:265433:265490 [0] NCCL INFO Initialized NET plugin IB
+a0023:265433:265490 [0] NCCL INFO Assigned NET plugin IB to comm
+a0023:265433:265490 [0] NCCL INFO Using network IB
+a0003:258590:258642 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to ^lo,docker0
+a0003:258590:258642 [0] NCCL INFO NET/IB : Using [0]mlx5_0:1/IB [RO]; OOB em3:10.6.1.3<0>
+a0003:258590:258642 [0] NCCL INFO Initialized NET plugin IB
+a0003:258590:258642 [0] NCCL INFO Assigned NET plugin IB to comm
+a0003:258590:258642 [0] NCCL INFO Using network IB
+a0023:265433:265490 [0] NCCL INFO ncclCommInitRankConfig comm 0x55ed6e5258a0 rank 4 nranks 8 cudaDev 0 nvmlDev 0 busId 1000 commId 0xcaed601dc98d987e - Init START
+a0003:258590:258642 [0] NCCL INFO ncclCommInitRankConfig comm 0x5570723011f0 rank 0 nranks 8 cudaDev 0 nvmlDev 0 busId 1000 commId 0xcaed601dc98d987e - Init START
+a0003:258593:258593 [3] NCCL INFO cudaDriverVersion 12040
+a0003:258593:258593 [3] NCCL INFO NCCL_SOCKET_IFNAME set by environment to ^lo,docker0
+a0023:265434:265434 [1] NCCL INFO cudaDriverVersion 12040
+a0023:265434:265434 [1] NCCL INFO NCCL_SOCKET_IFNAME set by environment to ^lo,docker0
+a0003:258593:258593 [3] NCCL INFO Bootstrap: Using em3:10.6.1.3<0>
+a0003:258593:258593 [3] NCCL INFO NCCL version 2.27.5+cuda12.9
+a0023:265434:265434 [1] NCCL INFO Bootstrap: Using em3:10.6.4.5<0>
+a0023:265434:265434 [1] NCCL INFO NCCL version 2.27.5+cuda12.9
+a0023:265436:265436 [3] NCCL INFO cudaDriverVersion 12040
+a0023:265436:265436 [3] NCCL INFO NCCL_SOCKET_IFNAME set by environment to ^lo,docker0
+a0023:265436:265436 [3] NCCL INFO Bootstrap: Using em3:10.6.4.5<0>
+a0023:265436:265436 [3] NCCL INFO NCCL version 2.27.5+cuda12.9
+a0023:265434:265434 [1] NCCL INFO Comm config Blocking set to 1
+a0003:258593:258593 [3] NCCL INFO Comm config Blocking set to 1
+a0003:258592:258592 [2] NCCL INFO cudaDriverVersion 12040
+a0003:258592:258592 [2] NCCL INFO NCCL_SOCKET_IFNAME set by environment to ^lo,docker0
+a0003:258592:258592 [2] NCCL INFO Bootstrap: Using em3:10.6.1.3<0>
+a0003:258592:258592 [2] NCCL INFO NCCL version 2.27.5+cuda12.9
+a0023:265436:265436 [3] NCCL INFO Comm config Blocking set to 1
+a0003:258592:258592 [2] NCCL INFO Comm config Blocking set to 1
+a0023:265435:265435 [2] NCCL INFO cudaDriverVersion 12040
+a0023:265435:265435 [2] NCCL INFO NCCL_SOCKET_IFNAME set by environment to ^lo,docker0
+a0023:265435:265435 [2] NCCL INFO Bootstrap: Using em3:10.6.4.5<0>
+a0023:265435:265435 [2] NCCL INFO NCCL version 2.27.5+cuda12.9
+a0023:265435:265435 [2] NCCL INFO Comm config Blocking set to 1
+a0003:258591:258591 [1] NCCL INFO cudaDriverVersion 12040
+a0003:258591:258591 [1] NCCL INFO NCCL_SOCKET_IFNAME set by environment to ^lo,docker0
+a0003:258591:258591 [1] NCCL INFO Bootstrap: Using em3:10.6.1.3<0>
+a0003:258591:258591 [1] NCCL INFO NCCL version 2.27.5+cuda12.9
+a0003:258591:258591 [1] NCCL INFO Comm config Blocking set to 1
+a0003:258593:258651 [3] NCCL INFO NET/Plugin: Could not find: libnccl-net.so. 
+a0003:258593:258651 [3] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+a0023:265434:265500 [1] NCCL INFO NET/Plugin: Could not find: libnccl-net.so. 
+a0023:265434:265500 [1] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+a0003:258592:258652 [2] NCCL INFO NET/Plugin: Could not find: libnccl-net.so. 
+a0003:258592:258652 [2] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+a0023:265436:265502 [3] NCCL INFO NET/Plugin: Could not find: libnccl-net.so. 
+a0023:265436:265502 [3] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+a0003:258591:258653 [1] NCCL INFO NET/Plugin: Could not find: libnccl-net.so. 
+a0003:258591:258653 [1] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+a0023:265434:265500 [1] NCCL INFO NCCL_SOCKET_IFNAME set by environment to ^lo,docker0
+a0003:258592:258652 [2] NCCL INFO NCCL_SOCKET_IFNAME set by environment to ^lo,docker0
+a0003:258593:258651 [3] NCCL INFO NCCL_SOCKET_IFNAME set by environment to ^lo,docker0
+a0023:265436:265502 [3] NCCL INFO NCCL_SOCKET_IFNAME set by environment to ^lo,docker0
+a0023:265434:265500 [1] NCCL INFO NET/IB : Using [0]mlx5_0:1/IB [RO]; OOB em3:10.6.4.5<0>
+a0023:265434:265500 [1] NCCL INFO Initialized NET plugin IB
+a0023:265435:265503 [2] NCCL INFO NET/Plugin: Could not find: libnccl-net.so. 
+a0023:265435:265503 [2] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+a0023:265434:265500 [1] NCCL INFO Assigned NET plugin IB to comm
+a0023:265434:265500 [1] NCCL INFO Using network IB
+a0003:258592:258652 [2] NCCL INFO NET/IB : Using [0]mlx5_0:1/IB [RO]; OOB em3:10.6.1.3<0>
+a0003:258592:258652 [2] NCCL INFO Initialized NET plugin IB
+a0003:258593:258651 [3] NCCL INFO NET/IB : Using [0]mlx5_0:1/IB [RO]; OOB em3:10.6.1.3<0>
+a0003:258593:258651 [3] NCCL INFO Initialized NET plugin IB
+a0003:258592:258652 [2] NCCL INFO Assigned NET plugin IB to comm
+a0003:258592:258652 [2] NCCL INFO Using network IB
+a0003:258593:258651 [3] NCCL INFO Assigned NET plugin IB to comm
+a0003:258593:258651 [3] NCCL INFO Using network IB
+a0023:265436:265502 [3] NCCL INFO NET/IB : Using [0]mlx5_0:1/IB [RO]; OOB em3:10.6.4.5<0>
+a0023:265436:265502 [3] NCCL INFO Initialized NET plugin IB
+a0023:265436:265502 [3] NCCL INFO Assigned NET plugin IB to comm
+a0023:265436:265502 [3] NCCL INFO Using network IB
+a0023:265434:265500 [1] NCCL INFO ncclCommInitRankConfig comm 0x5630bacdcc20 rank 5 nranks 8 cudaDev 1 nvmlDev 1 busId 41000 commId 0xcaed601dc98d987e - Init START
+a0023:265436:265502 [3] NCCL INFO ncclCommInitRankConfig comm 0x56157f4cfb00 rank 7 nranks 8 cudaDev 3 nvmlDev 3 busId c1000 commId 0xcaed601dc98d987e - Init START
+a0003:258593:258651 [3] NCCL INFO ncclCommInitRankConfig comm 0x55708540ef90 rank 3 nranks 8 cudaDev 3 nvmlDev 3 busId c1000 commId 0xcaed601dc98d987e - Init START
+a0003:258592:258652 [2] NCCL INFO ncclCommInitRankConfig comm 0x55789418aa00 rank 2 nranks 8 cudaDev 2 nvmlDev 2 busId 81000 commId 0xcaed601dc98d987e - Init START
+a0023:265435:265503 [2] NCCL INFO NCCL_SOCKET_IFNAME set by environment to ^lo,docker0
+a0003:258591:258653 [1] NCCL INFO NCCL_SOCKET_IFNAME set by environment to ^lo,docker0
+a0003:258593:258651 [3] NCCL INFO RAS client listening socket at ::1<28028>
+a0023:265435:265503 [2] NCCL INFO NET/IB : Using [0]mlx5_0:1/IB [RO]; OOB em3:10.6.4.5<0>
+a0023:265435:265503 [2] NCCL INFO Initialized NET plugin IB
+a0023:265435:265503 [2] NCCL INFO Assigned NET plugin IB to comm
+a0023:265435:265503 [2] NCCL INFO Using network IB
+a0003:258591:258653 [1] NCCL INFO NET/IB : Using [0]mlx5_0:1/IB [RO]; OOB em3:10.6.1.3<0>
+a0003:258591:258653 [1] NCCL INFO Initialized NET plugin IB
+a0003:258591:258653 [1] NCCL INFO Assigned NET plugin IB to comm
+a0003:258591:258653 [1] NCCL INFO Using network IB
+a0023:265433:265490 [0] NCCL INFO RAS client listening socket at ::1<28028>
+a0003:258591:258653 [1] NCCL INFO ncclCommInitRankConfig comm 0x560f8be1caa0 rank 1 nranks 8 cudaDev 1 nvmlDev 1 busId 41000 commId 0xcaed601dc98d987e - Init START
+a0023:265435:265503 [2] NCCL INFO ncclCommInitRankConfig comm 0x55a856662840 rank 6 nranks 8 cudaDev 2 nvmlDev 2 busId 81000 commId 0xcaed601dc98d987e - Init START
+a0003:258592:258652 [2] NCCL INFO RAS client listening socket at ::1<28028>
+a0003:258591:258653 [1] NCCL INFO RAS client listening socket at ::1<28028>
+a0003:258590:258642 [0] NCCL INFO RAS client listening socket at ::1<28028>
+a0023:265434:265500 [1] NCCL INFO RAS client listening socket at ::1<28028>
+a0023:265435:265503 [2] NCCL INFO RAS client listening socket at ::1<28028>
+a0023:265436:265502 [3] NCCL INFO RAS client listening socket at ::1<28028>
+a0003:258592:258652 [2] NCCL INFO Bootstrap timings total 0.036330 (create 0.000027, send 0.000104, recv 0.002970, ring 0.007575, delay 0.000000)
+a0003:258591:258653 [1] NCCL INFO Bootstrap timings total 0.011926 (create 0.000028, send 0.000092, recv 0.000187, ring 0.005795, delay 0.000000)
+a0003:258593:258651 [3] NCCL INFO Bootstrap timings total 0.036374 (create 0.000039, send 0.002844, recv 0.000169, ring 0.027316, delay 0.000000)
+a0023:265436:265502 [3] NCCL INFO Bootstrap timings total 0.037741 (create 0.000029, send 0.000115, recv 0.000225, ring 0.000249, delay 0.000000)
+a0023:265434:265500 [1] NCCL INFO Bootstrap timings total 0.040703 (create 0.000058, send 0.000170, recv 0.033304, ring 0.000360, delay 0.000001)
+a0003:258590:258642 [0] NCCL INFO Bootstrap timings total 0.308033 (create 0.000056, send 0.000141, recv 0.296148, ring 0.005707, delay 0.000000)
+a0023:265433:265490 [0] NCCL INFO Bootstrap timings total 0.308893 (create 0.000064, send 0.000189, recv 0.268439, ring 0.025625, delay 0.000000)
+a0023:265435:265503 [2] NCCL INFO Bootstrap timings total 0.008504 (create 0.000027, send 0.000121, recv 0.000363, ring 0.000276, delay 0.000000)
+a0003:258591:258653 [1] NCCL INFO Setting affinity for GPU 1 to 0-3
+a0003:258591:258653 [1] NCCL INFO NVLS multicast support is not available on dev 1 (NVLS_NCHANNELS 0)
+a0003:258590:258642 [0] NCCL INFO NVLS multicast support is not available on dev 0 (NVLS_NCHANNELS 0)
+a0003:258592:258652 [2] NCCL INFO NVLS multicast support is not available on dev 2 (NVLS_NCHANNELS 0)
+a0003:258593:258651 [3] NCCL INFO Setting affinity for GPU 3 to 48-51
+a0003:258593:258651 [3] NCCL INFO NVLS multicast support is not available on dev 3 (NVLS_NCHANNELS 0)
+a0023:265433:265490 [0] NCCL INFO NVLS multicast support is not available on dev 0 (NVLS_NCHANNELS 0)
+a0023:265434:265500 [1] NCCL INFO Setting affinity for GPU 1 to 0-3
+a0023:265435:265503 [2] NCCL INFO NVLS multicast support is not available on dev 2 (NVLS_NCHANNELS 0)
+a0023:265436:265502 [3] NCCL INFO Setting affinity for GPU 3 to 48-51
+a0023:265434:265500 [1] NCCL INFO NVLS multicast support is not available on dev 1 (NVLS_NCHANNELS 0)
+a0023:265436:265502 [3] NCCL INFO NVLS multicast support is not available on dev 3 (NVLS_NCHANNELS 0)
+a0003:258593:258651 [3] NCCL INFO comm 0x55708540ef90 rank 3 nRanks 8 nNodes 2 localRanks 4 localRank 3 MNNVL 0
+a0003:258592:258652 [2] NCCL INFO comm 0x55789418aa00 rank 2 nRanks 8 nNodes 2 localRanks 4 localRank 2 MNNVL 0
+a0003:258593:258651 [3] NCCL INFO Trees [0] 0/-1/-1->3->1 [1] 0/-1/-1->3->1 [2] 0/-1/-1->3->1 [3] 0/-1/-1->3->1
+a0003:258593:258651 [3] NCCL INFO P2P Chunksize set to 131072
+a0003:258592:258652 [2] NCCL INFO Trees [0] 1/6/-1->2->-1 [1] 1/6/-1->2->-1 [2] 1/-1/-1->2->6 [3] 1/-1/-1->2->6
+a0003:258592:258652 [2] NCCL INFO P2P Chunksize set to 131072
+a0003:258590:258642 [0] NCCL INFO comm 0x5570723011f0 rank 0 nRanks 8 nNodes 2 localRanks 4 localRank 0 MNNVL 0
+a0023:265436:265502 [3] NCCL INFO comm 0x56157f4cfb00 rank 7 nRanks 8 nNodes 2 localRanks 4 localRank 3 MNNVL 0
+a0003:258591:258653 [1] NCCL INFO comm 0x560f8be1caa0 rank 1 nRanks 8 nNodes 2 localRanks 4 localRank 1 MNNVL 0
+a0023:265435:265503 [2] NCCL INFO comm 0x55a856662840 rank 6 nRanks 8 nNodes 2 localRanks 4 localRank 2 MNNVL 0
+a0003:258590:258642 [0] NCCL INFO Channel 00/04 : 0 3 1 6 4 7 5 2
+a0003:258590:258642 [0] NCCL INFO Channel 01/04 : 0 3 6 5 4 7 2 1
+a0023:265436:265502 [3] NCCL INFO Trees [0] 4/-1/-1->7->5 [1] 4/-1/-1->7->5 [2] 4/-1/-1->7->5 [3] 4/-1/-1->7->5
+a0003:258590:258642 [0] NCCL INFO Channel 02/04 : 0 3 1 6 4 7 5 2
+a0003:258590:258642 [0] NCCL INFO Channel 03/04 : 0 3 6 5 4 7 2 1
+a0003:258590:258642 [0] NCCL INFO Trees [0] -1/-1/-1->0->3 [1] -1/-1/-1->0->3 [2] -1/-1/-1->0->3 [3] -1/-1/-1->0->3
+a0003:258590:258642 [0] NCCL INFO P2P Chunksize set to 131072
+a0023:265435:265503 [2] NCCL INFO Trees [0] 5/-1/-1->6->2 [1] 5/-1/-1->6->2 [2] 5/2/-1->6->-1 [3] 5/2/-1->6->-1
+a0023:265436:265502 [3] NCCL INFO P2P Chunksize set to 131072
+a0023:265433:265490 [0] NCCL INFO comm 0x55ed6e5258a0 rank 4 nRanks 8 nNodes 2 localRanks 4 localRank 0 MNNVL 0
+a0023:265435:265503 [2] NCCL INFO P2P Chunksize set to 131072
+a0023:265434:265500 [1] NCCL INFO comm 0x5630bacdcc20 rank 5 nRanks 8 nNodes 2 localRanks 4 localRank 1 MNNVL 0
+a0023:265433:265490 [0] NCCL INFO Trees [0] -1/-1/-1->4->7 [1] -1/-1/-1->4->7 [2] -1/-1/-1->4->7 [3] -1/-1/-1->4->7
+a0003:258591:258653 [1] NCCL INFO Trees [0] 3/-1/-1->1->2 [1] 3/-1/-1->1->2 [2] 3/-1/-1->1->2 [3] 3/-1/-1->1->2
+a0003:258591:258653 [1] NCCL INFO P2P Chunksize set to 131072
+a0023:265433:265490 [0] NCCL INFO P2P Chunksize set to 131072
+a0023:265434:265500 [1] NCCL INFO Trees [0] 7/-1/-1->5->6 [1] 7/-1/-1->5->6 [2] 7/-1/-1->5->6 [3] 7/-1/-1->5->6
+a0023:265434:265500 [1] NCCL INFO P2P Chunksize set to 131072
+a0003:258593:258651 [3] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so. 
+a0003:258593:258663 [3] NCCL INFO [Proxy Service] Device 3 CPU core 51
+a0003:258593:258664 [3] NCCL INFO [Proxy Service UDS] Device 3 CPU core 49
+a0003:258590:258642 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so. 
+a0003:258590:258642 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0
+a0003:258592:258652 [2] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so. 
+a0003:258591:258653 [1] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so. 
+a0003:258590:258665 [0] NCCL INFO [Proxy Service] Device 0 CPU core 51
+a0003:258591:258668 [1] NCCL INFO [Proxy Service] Device 1 CPU core 2
+a0003:258591:258670 [1] NCCL INFO [Proxy Service UDS] Device 1 CPU core 2
+a0003:258590:258667 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 51
+a0003:258592:258666 [2] NCCL INFO [Proxy Service] Device 2 CPU core 51
+a0003:258592:258669 [2] NCCL INFO [Proxy Service UDS] Device 2 CPU core 51
+a0023:265433:265490 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so. 
+a0023:265435:265503 [2] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so. 
+a0023:265434:265500 [1] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so. 
+a0023:265436:265502 [3] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so. 
+a0023:265434:265514 [1] NCCL INFO [Proxy Service] Device 1 CPU core 1
+a0023:265434:265518 [1] NCCL INFO [Proxy Service UDS] Device 1 CPU core 1
+a0023:265435:265517 [2] NCCL INFO [Proxy Service] Device 2 CPU core 51
+a0023:265436:265515 [3] NCCL INFO [Proxy Service] Device 3 CPU core 51
+a0023:265433:265516 [0] NCCL INFO [Proxy Service] Device 0 CPU core 51
+a0023:265436:265519 [3] NCCL INFO [Proxy Service UDS] Device 3 CPU core 51
+a0023:265433:265520 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 50
+a0023:265435:265521 [2] NCCL INFO [Proxy Service UDS] Device 2 CPU core 49
+a0023:265436:265502 [3] NCCL INFO threadThresholds 8/8/64 | 64/8/64 | 512 | 512
+a0023:265436:265502 [3] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+a0023:265433:265490 [0] NCCL INFO threadThresholds 8/8/64 | 64/8/64 | 512 | 512
+a0023:265433:265490 [0] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+a0023:265435:265503 [2] NCCL INFO threadThresholds 8/8/64 | 64/8/64 | 512 | 512
+a0023:265435:265503 [2] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+a0023:265434:265500 [1] NCCL INFO threadThresholds 8/8/64 | 64/8/64 | 512 | 512
+a0023:265434:265500 [1] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+a0003:258592:258652 [2] NCCL INFO threadThresholds 8/8/64 | 64/8/64 | 512 | 512
+a0003:258592:258652 [2] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+a0003:258590:258642 [0] NCCL INFO threadThresholds 8/8/64 | 64/8/64 | 512 | 512
+a0003:258590:258642 [0] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+a0003:258591:258653 [1] NCCL INFO threadThresholds 8/8/64 | 64/8/64 | 512 | 512
+a0003:258591:258653 [1] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+a0003:258593:258651 [3] NCCL INFO threadThresholds 8/8/64 | 64/8/64 | 512 | 512
+a0003:258593:258651 [3] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+a0003:258590:258642 [0] NCCL INFO CC Off, workFifoBytes 1048576
+a0023:265433:265490 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so. Using internal tuner plugin.
+a0023:265433:265490 [0] NCCL INFO ncclCommInitRankConfig comm 0x55ed6e5258a0 rank 4 nranks 8 cudaDev 0 nvmlDev 0 busId 1000 commId 0xcaed601dc98d987e - Init COMPLETE
+a0023:265433:265490 [0] NCCL INFO Init timings - ncclCommInitRankConfig: rank 4 nranks 8 total 1.01 (kernels 0.33, alloc 0.16, bootstrap 0.31, allgathers 0.01, topo 0.15, graphs 0.00, connections 0.01, rest 0.03)
+a0023:265435:265503 [2] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so. Using internal tuner plugin.
+a0023:265436:265502 [3] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so. Using internal tuner plugin.
+a0023:265435:265503 [2] NCCL INFO ncclCommInitRankConfig comm 0x55a856662840 rank 6 nranks 8 cudaDev 2 nvmlDev 2 busId 81000 commId 0xcaed601dc98d987e - Init COMPLETE
+a0023:265436:265502 [3] NCCL INFO ncclCommInitRankConfig comm 0x56157f4cfb00 rank 7 nranks 8 cudaDev 3 nvmlDev 3 busId c1000 commId 0xcaed601dc98d987e - Init COMPLETE
+a0023:265435:265503 [2] NCCL INFO Init timings - ncclCommInitRankConfig: rank 6 nranks 8 total 0.40 (kernels 0.13, alloc 0.06, bootstrap 0.01, allgathers 0.01, topo 0.15, graphs 0.00, connections 0.01, rest 0.03)
+a0023:265436:265502 [3] NCCL INFO Init timings - ncclCommInitRankConfig: rank 7 nranks 8 total 0.40 (kernels 0.09, alloc 0.07, bootstrap 0.04, allgathers 0.01, topo 0.15, graphs 0.00, connections 0.01, rest 0.03)
+a0023:265434:265500 [1] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so. Using internal tuner plugin.
+a0023:265434:265500 [1] NCCL INFO ncclCommInitRankConfig comm 0x5630bacdcc20 rank 5 nranks 8 cudaDev 1 nvmlDev 1 busId 41000 commId 0xcaed601dc98d987e - Init COMPLETE
+a0023:265434:265500 [1] NCCL INFO Init timings - ncclCommInitRankConfig: rank 5 nranks 8 total 0.41 (kernels 0.10, alloc 0.06, bootstrap 0.04, allgathers 0.01, topo 0.15, graphs 0.00, connections 0.01, rest 0.03)
+a0003:258590:258642 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so. Using internal tuner plugin.
+a0003:258590:258642 [0] NCCL INFO ncclCommInitRankConfig comm 0x5570723011f0 rank 0 nranks 8 cudaDev 0 nvmlDev 0 busId 1000 commId 0xcaed601dc98d987e - Init COMPLETE
+a0003:258590:258642 [0] NCCL INFO Init timings - ncclCommInitRankConfig: rank 0 nranks 8 total 1.13 (kernels 0.44, alloc 0.17, bootstrap 0.31, allgathers 0.02, topo 0.14, graphs 0.00, connections 0.02, rest 0.03)
+a0003:258592:258652 [2] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so. Using internal tuner plugin.
+a0003:258593:258651 [3] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so. Using internal tuner plugin.
+a0003:258592:258652 [2] NCCL INFO ncclCommInitRankConfig comm 0x55789418aa00 rank 2 nranks 8 cudaDev 2 nvmlDev 2 busId 81000 commId 0xcaed601dc98d987e - Init COMPLETE
+a0003:258593:258651 [3] NCCL INFO ncclCommInitRankConfig comm 0x55708540ef90 rank 3 nranks 8 cudaDev 3 nvmlDev 3 busId c1000 commId 0xcaed601dc98d987e - Init COMPLETE
+a0003:258592:258652 [2] NCCL INFO Init timings - ncclCommInitRankConfig: rank 2 nranks 8 total 0.41 (kernels 0.09, alloc 0.07, bootstrap 0.04, allgathers 0.02, topo 0.15, graphs 0.00, connections 0.02, rest 0.03)
+a0003:258593:258651 [3] NCCL INFO Init timings - ncclCommInitRankConfig: rank 3 nranks 8 total 0.42 (kernels 0.09, alloc 0.07, bootstrap 0.04, allgathers 0.02, topo 0.15, graphs 0.00, connections 0.03, rest 0.03)
+a0003:258591:258653 [1] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so. Using internal tuner plugin.
+a0003:258591:258653 [1] NCCL INFO ncclCommInitRankConfig comm 0x560f8be1caa0 rank 1 nranks 8 cudaDev 1 nvmlDev 1 busId 41000 commId 0xcaed601dc98d987e - Init COMPLETE
+a0003:258591:258653 [1] NCCL INFO Init timings - ncclCommInitRankConfig: rank 1 nranks 8 total 0.40 (kernels 0.11, alloc 0.06, bootstrap 0.01, allgathers 0.02, topo 0.14, graphs 0.00, connections 0.02, rest 0.03)
+a0023:265433:265522 [0] NCCL INFO Channel 00/0 : 4[0] -> 7[3] via P2P/CUMEM/read
+a0003:258590:258671 [0] NCCL INFO Channel 00/0 : 0[0] -> 3[3] via P2P/CUMEM/read
+a0003:258590:258671 [0] NCCL INFO Channel 01/0 : 0[0] -> 3[3] via P2P/CUMEM/read
+a0023:265433:265522 [0] NCCL INFO Channel 01/0 : 4[0] -> 7[3] via P2P/CUMEM/read
+a0003:258590:258671 [0] NCCL INFO Channel 02/0 : 0[0] -> 3[3] via P2P/CUMEM/read
+a0023:265433:265522 [0] NCCL INFO Channel 02/0 : 4[0] -> 7[3] via P2P/CUMEM/read
+a0023:265433:265522 [0] NCCL INFO Channel 03/0 : 4[0] -> 7[3] via P2P/CUMEM/read
+a0023:265434:265525 [1] NCCL INFO Channel 00/0 : 5[1] -> 6[2] via P2P/CUMEM/read
+a0003:258590:258671 [0] NCCL INFO Channel 03/0 : 0[0] -> 3[3] via P2P/CUMEM/read
+a0023:265434:265525 [1] NCCL INFO Channel 01/0 : 5[1] -> 6[2] via P2P/CUMEM/read
+a0023:265434:265525 [1] NCCL INFO Channel 02/0 : 5[1] -> 6[2] via P2P/CUMEM/read
+a0023:265434:265525 [1] NCCL INFO Channel 03/0 : 5[1] -> 6[2] via P2P/CUMEM/read
+a0023:265434:265525 [1] NCCL INFO Channel 00/0 : 5[1] -> 7[3] via P2P/CUMEM/read
+a0023:265434:265525 [1] NCCL INFO Channel 01/0 : 5[1] -> 7[3] via P2P/CUMEM/read
+a0023:265434:265525 [1] NCCL INFO Channel 02/0 : 5[1] -> 7[3] via P2P/CUMEM/read
+a0023:265434:265525 [1] NCCL INFO Channel 03/0 : 5[1] -> 7[3] via P2P/CUMEM/read
+a0003:258591:258672 [1] NCCL INFO Channel 00/0 : 1[1] -> 2[2] via P2P/CUMEM/read
+a0023:265436:265524 [3] NCCL INFO Channel 00/0 : 7[3] -> 4[0] via P2P/CUMEM/read
+a0003:258591:258672 [1] NCCL INFO Channel 01/0 : 1[1] -> 2[2] via P2P/CUMEM/read
+a0023:265436:265524 [3] NCCL INFO Channel 01/0 : 7[3] -> 4[0] via P2P/CUMEM/read
+a0023:265436:265524 [3] NCCL INFO Channel 02/0 : 7[3] -> 4[0] via P2P/CUMEM/read
+a0023:265436:265524 [3] NCCL INFO Channel 03/0 : 7[3] -> 4[0] via P2P/CUMEM/read
+a0023:265436:265524 [3] NCCL INFO Channel 00/0 : 7[3] -> 5[1] via P2P/CUMEM/read
+a0003:258591:258672 [1] NCCL INFO Channel 02/0 : 1[1] -> 2[2] via P2P/CUMEM/read
+a0003:258591:258672 [1] NCCL INFO Channel 03/0 : 1[1] -> 2[2] via P2P/CUMEM/read
+a0023:265436:265524 [3] NCCL INFO Channel 01/0 : 7[3] -> 5[1] via P2P/CUMEM/read
+a0003:258591:258672 [1] NCCL INFO Channel 00/0 : 1[1] -> 3[3] via P2P/CUMEM/read
+a0023:265436:265524 [3] NCCL INFO Channel 02/0 : 7[3] -> 5[1] via P2P/CUMEM/read
+a0003:258591:258672 [1] NCCL INFO Channel 01/0 : 1[1] -> 3[3] via P2P/CUMEM/read
+a0003:258591:258672 [1] NCCL INFO Channel 02/0 : 1[1] -> 3[3] via P2P/CUMEM/read
+a0003:258591:258672 [1] NCCL INFO Channel 03/0 : 1[1] -> 3[3] via P2P/CUMEM/read
+a0023:265436:265524 [3] NCCL INFO Channel 03/0 : 7[3] -> 5[1] via P2P/CUMEM/read
+a0023:265435:265523 [2] NCCL INFO Channel 00/0 : 2[2] -> 6[2] [receive] via NET/IB/0
+a0023:265435:265526 [2] NCCL INFO [Proxy Progress] Device 2 CPU core 50
+a0023:265435:265523 [2] NCCL INFO Channel 01/0 : 2[2] -> 6[2] [receive] via NET/IB/0
+a0023:265435:265523 [2] NCCL INFO Channel 02/0 : 2[2] -> 6[2] [receive] via NET/IB/0
+a0023:265435:265523 [2] NCCL INFO Channel 03/0 : 2[2] -> 6[2] [receive] via NET/IB/0
+a0023:265435:265523 [2] NCCL INFO Channel 00/0 : 6[2] -> 2[2] [send] via NET/IB/0
+a0023:265435:265523 [2] NCCL INFO Channel 01/0 : 6[2] -> 2[2] [send] via NET/IB/0
+a0023:265435:265523 [2] NCCL INFO Channel 02/0 : 6[2] -> 2[2] [send] via NET/IB/0
+a0023:265435:265523 [2] NCCL INFO Channel 03/0 : 6[2] -> 2[2] [send] via NET/IB/0
+a0003:258592:258675 [2] NCCL INFO [Proxy Progress] Device 2 CPU core 3
+a0003:258592:258674 [2] NCCL INFO Channel 00/0 : 6[2] -> 2[2] [receive] via NET/IB/0
+a0003:258592:258674 [2] NCCL INFO Channel 01/0 : 6[2] -> 2[2] [receive] via NET/IB/0
+a0003:258592:258674 [2] NCCL INFO Channel 02/0 : 6[2] -> 2[2] [receive] via NET/IB/0
+a0003:258592:258674 [2] NCCL INFO Channel 03/0 : 6[2] -> 2[2] [receive] via NET/IB/0
+a0003:258592:258674 [2] NCCL INFO Channel 00/0 : 2[2] -> 6[2] [send] via NET/IB/0
+a0003:258592:258674 [2] NCCL INFO Channel 01/0 : 2[2] -> 6[2] [send] via NET/IB/0
+a0003:258592:258674 [2] NCCL INFO Channel 02/0 : 2[2] -> 6[2] [send] via NET/IB/0
+a0003:258592:258674 [2] NCCL INFO Channel 03/0 : 2[2] -> 6[2] [send] via NET/IB/0
+a0023:265435:265523 [2] NCCL INFO Channel 00/0 : 6[2] -> 5[1] via P2P/CUMEM/read
+a0023:265435:265523 [2] NCCL INFO Channel 01/0 : 6[2] -> 5[1] via P2P/CUMEM/read
+a0003:258593:258673 [3] NCCL INFO Channel 00/0 : 3[3] -> 0[0] via P2P/CUMEM/read
+a0003:258592:258674 [2] NCCL INFO Channel 00/0 : 2[2] -> 1[1] via P2P/CUMEM/read
+a0003:258593:258673 [3] NCCL INFO Channel 01/0 : 3[3] -> 0[0] via P2P/CUMEM/read
+a0003:258593:258673 [3] NCCL INFO Channel 02/0 : 3[3] -> 0[0] via P2P/CUMEM/read
+a0003:258593:258673 [3] NCCL INFO Channel 03/0 : 3[3] -> 0[0] via P2P/CUMEM/read
+a0023:265435:265523 [2] NCCL INFO Channel 02/0 : 6[2] -> 5[1] via P2P/CUMEM/read
+a0003:258592:258674 [2] NCCL INFO Channel 01/0 : 2[2] -> 1[1] via P2P/CUMEM/read
+a0003:258592:258674 [2] NCCL INFO Channel 02/0 : 2[2] -> 1[1] via P2P/CUMEM/read
+a0003:258592:258674 [2] NCCL INFO Channel 03/0 : 2[2] -> 1[1] via P2P/CUMEM/read
+a0003:258593:258673 [3] NCCL INFO Channel 00/0 : 3[3] -> 1[1] via P2P/CUMEM/read
+a0003:258593:258673 [3] NCCL INFO Channel 01/0 : 3[3] -> 1[1] via P2P/CUMEM/read
+a0003:258593:258673 [3] NCCL INFO Channel 02/0 : 3[3] -> 1[1] via P2P/CUMEM/read
+a0003:258593:258673 [3] NCCL INFO Channel 03/0 : 3[3] -> 1[1] via P2P/CUMEM/read
+a0023:265435:265523 [2] NCCL INFO Channel 03/0 : 6[2] -> 5[1] via P2P/CUMEM/read
+a0023:265433:265522 [0] NCCL INFO Connected all trees
+a0023:265436:265524 [3] NCCL INFO Connected all trees
+a0023:265434:265525 [1] NCCL INFO Connected all trees
+a0023:265435:265523 [2] NCCL INFO Connected all trees
+a0003:258590:258671 [0] NCCL INFO Connected all trees
+a0003:258593:258673 [3] NCCL INFO Connected all trees
+a0003:258591:258672 [1] NCCL INFO Connected all trees
+a0003:258592:258674 [2] NCCL INFO Connected all trees
+/fs/scratch/PAS2836/krishnakb/ipa_gpt_models/checkpoints/tam_mal_gpt2/000_611c3acc-ed81-40be-87a5-911a169a2b49.txt
+a0003:258592:258700 [2] NCCL INFO Channel 01/0 : 7[3] -> 2[2] [receive] via NET/IB/0
+a0003:258592:258700 [2] NCCL INFO Channel 03/0 : 7[3] -> 2[2] [receive] via NET/IB/0
+a0003:258591:258703 [1] NCCL INFO [Proxy Progress] Device 1 CPU core 3
+a0003:258591:258702 [1] NCCL INFO Channel 00/0 : 1[1] -> 6[2] [send] via NET/IB/0
+a0003:258591:258702 [1] NCCL INFO Channel 02/0 : 1[1] -> 6[2] [send] via NET/IB/0
+a0003:258593:258705 [3] NCCL INFO [Proxy Progress] Device 3 CPU core 49
+a0003:258593:258704 [3] NCCL INFO Channel 01/0 : 3[3] -> 6[2] [send] via NET/IB/0
+a0003:258593:258704 [3] NCCL INFO Channel 03/0 : 3[3] -> 6[2] [send] via NET/IB/0
+a0023:265434:265552 [1] NCCL INFO [Proxy Progress] Device 1 CPU core 3
+a0023:265434:265551 [1] NCCL INFO Channel 00/0 : 5[1] -> 2[2] [send] via NET/IB/0
+a0023:265434:265551 [1] NCCL INFO Channel 02/0 : 5[1] -> 2[2] [send] via NET/IB/0
+a0023:265436:265554 [3] NCCL INFO [Proxy Progress] Device 3 CPU core 51
+a0023:265436:265553 [3] NCCL INFO Channel 01/0 : 7[3] -> 2[2] [send] via NET/IB/0
+a0023:265436:265553 [3] NCCL INFO Channel 03/0 : 7[3] -> 2[2] [send] via NET/IB/0
+a0003:258592:258700 [2] NCCL INFO Channel 00/0 : 5[1] -> 2[2] [receive] via NET/IB/0
+a0003:258592:258700 [2] NCCL INFO Channel 02/0 : 5[1] -> 2[2] [receive] via NET/IB/0
+a0003:258592:258700 [2] NCCL INFO Channel 00/0 : 2[2] -> 0[0] via P2P/CUMEM/read
+a0023:265434:265551 [1] NCCL INFO Channel 01/0 : 5[1] -> 4[0] via P2P/CUMEM/read
+a0023:265434:265551 [1] NCCL INFO Channel 03/0 : 5[1] -> 4[0] via P2P/CUMEM/read
+a0003:258592:258700 [2] NCCL INFO Channel 02/0 : 2[2] -> 0[0] via P2P/CUMEM/read
+a0023:265435:265555 [2] NCCL INFO Channel 01/0 : 3[3] -> 6[2] [receive] via NET/IB/0
+a0023:265435:265555 [2] NCCL INFO Channel 03/0 : 3[3] -> 6[2] [receive] via NET/IB/0
+a0023:265435:265555 [2] NCCL INFO Channel 00/0 : 1[1] -> 6[2] [receive] via NET/IB/0
+a0023:265435:265555 [2] NCCL INFO Channel 02/0 : 1[1] -> 6[2] [receive] via NET/IB/0
+a0023:265435:265555 [2] NCCL INFO Channel 00/0 : 6[2] -> 4[0] via P2P/CUMEM/read
+a0003:258591:258702 [1] NCCL INFO Channel 01/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+a0023:265435:265555 [2] NCCL INFO Channel 02/0 : 6[2] -> 4[0] via P2P/CUMEM/read
+a0003:258591:258702 [1] NCCL INFO Channel 03/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+a0003:258592:258700 [2] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+a0003:258593:258704 [3] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+a0003:258590:258701 [0] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+a0003:258591:258702 [1] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+a0023:265435:265555 [2] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+a0023:265434:265551 [1] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+a0023:265433:265556 [0] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+a0023:265436:265553 [3] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+
+[2025-11-02 03:38:17] a0003:258592:275362 [2] misc/strongstream.cc:403 NCCL WARN Cuda failure 'device-side assert triggered'
+
+[2025-11-02 03:38:17] a0003:258592:275362 [2] init.cc:2024 NCCL WARN commDestroySync: comm 0x55789418aa00 rank 2 sync hostStream error 1
+
+
+[2025-11-02 03:38:17] a0003:258592:275362 [2] misc/strongstream.cc:403 NCCL WARN Cuda failure 'device-side assert triggered'
+
+[2025-11-02 03:38:17] a0003:258592:275362 [2] init.cc:2027 NCCL WARN commDestroySync: comm 0x55789418aa00 rank 2 sync deviceStream error 1
+
+a0003:258592:275362 [2] NCCL INFO misc/socket.cc:64 -> 3
+a0003:258592:275362 [2] NCCL INFO misc/socket.cc:81 -> 3
+a0003:258592:275362 [2] NCCL INFO misc/socket.cc:863 -> 3
+a0003:258592:275362 [2] NCCL INFO misc/socket.cc:64 -> 3
+a0003:258592:275362 [2] NCCL INFO misc/socket.cc:81 -> 3
+a0003:258592:275362 [2] NCCL INFO misc/socket.cc:863 -> 3
+a0003:258592:275362 [2] NCCL INFO misc/socket.cc:64 -> 3
+a0003:258592:275362 [2] NCCL INFO misc/socket.cc:81 -> 3
+a0003:258592:275362 [2] NCCL INFO misc/socket.cc:863 -> 3
+a0003:258592:258666 [2] NCCL INFO misc/socket.cc:915 -> 3
+
+[2025-11-02 03:38:17] a0023:265436:282134 [3] misc/strongstream.cc:403 NCCL WARN Cuda failure 'device-side assert triggered'
+
+[2025-11-02 03:38:17] a0023:265436:282134 [3] init.cc:2024 NCCL WARN commDestroySync: comm 0x56157f4cfb00 rank 7 sync hostStream error 1
+
+
+[2025-11-02 03:38:17] a0023:265436:282134 [3] misc/strongstream.cc:403 NCCL WARN Cuda failure 'device-side assert triggered'
+
+[2025-11-02 03:38:17] a0023:265436:282134 [3] init.cc:2027 NCCL WARN commDestroySync: comm 0x56157f4cfb00 rank 7 sync deviceStream error 1
+
+a0023:265436:282134 [3] NCCL INFO misc/socket.cc:64 -> 3
+a0023:265436:282134 [3] NCCL INFO misc/socket.cc:81 -> 3
+a0023:265436:282134 [3] NCCL INFO misc/socket.cc:863 -> 3
+a0023:265436:282134 [3] NCCL INFO misc/socket.cc:64 -> 3
+a0023:265436:282134 [3] NCCL INFO misc/socket.cc:81 -> 3
+a0023:265436:282134 [3] NCCL INFO misc/socket.cc:863 -> 3
+a0023:265436:282134 [3] NCCL INFO misc/socket.cc:64 -> 3
+a0023:265436:282134 [3] NCCL INFO misc/socket.cc:81 -> 3
+a0023:265436:282134 [3] NCCL INFO misc/socket.cc:863 -> 3
+a0023:265436:265515 [3] NCCL INFO misc/socket.cc:915 -> 3
+
+[2025-11-02 03:38:17] a0003:258590:275364 [0] misc/strongstream.cc:403 NCCL WARN Cuda failure 'device-side assert triggered'
+
+[2025-11-02 03:38:17] a0003:258590:275364 [0] init.cc:2024 NCCL WARN commDestroySync: comm 0x5570723011f0 rank 0 sync hostStream error 1
+
+
+[2025-11-02 03:38:17] a0003:258590:275364 [0] misc/strongstream.cc:403 NCCL WARN Cuda failure 'device-side assert triggered'
+
+[2025-11-02 03:38:17] a0003:258590:275364 [0] init.cc:2027 NCCL WARN commDestroySync: comm 0x5570723011f0 rank 0 sync deviceStream error 1
+
+a0003:258590:258665 [0] NCCL INFO misc/socket.cc:915 -> 3
+a0003:258590:275364 [0] NCCL INFO misc/socket.cc:64 -> 3
+a0003:258590:275364 [0] NCCL INFO misc/socket.cc:81 -> 3
+a0003:258590:275364 [0] NCCL INFO misc/socket.cc:863 -> 3
+a0003:258590:275364 [0] NCCL INFO misc/socket.cc:64 -> 3
+a0003:258590:275364 [0] NCCL INFO misc/socket.cc:81 -> 3
+a0003:258590:275364 [0] NCCL INFO misc/socket.cc:863 -> 3
+a0003:258590:275364 [0] NCCL INFO misc/socket.cc:64 -> 3
+a0003:258590:275364 [0] NCCL INFO misc/socket.cc:81 -> 3
+a0003:258590:275364 [0] NCCL INFO misc/socket.cc:863 -> 3
+a0003:258590:275364 [0] NCCL INFO misc/socket.cc:64 -> 3
+a0003:258590:275364 [0] NCCL INFO misc/socket.cc:81 -> 3
+a0003:258590:275364 [0] NCCL INFO misc/socket.cc:863 -> 3
+a0003:258592:258666 [2] NCCL INFO misc/socket.cc:915 -> 3
+
+[2025-11-02 03:38:18] a0023:265433:282136 [0] misc/strongstream.cc:403 NCCL WARN Cuda failure 'device-side assert triggered'
+
+[2025-11-02 03:38:18] a0023:265433:282136 [0] init.cc:2024 NCCL WARN commDestroySync: comm 0x55ed6e5258a0 rank 4 sync hostStream error 1
+
+
+[2025-11-02 03:38:18] a0023:265433:282136 [0] misc/strongstream.cc:403 NCCL WARN Cuda failure 'device-side assert triggered'
+
+[2025-11-02 03:38:18] a0023:265433:282136 [0] init.cc:2027 NCCL WARN commDestroySync: comm 0x55ed6e5258a0 rank 4 sync deviceStream error 1
+
+a0023:265433:282136 [0] NCCL INFO misc/socket.cc:64 -> 3
+a0023:265433:282136 [0] NCCL INFO misc/socket.cc:81 -> 3
+a0023:265433:282136 [0] NCCL INFO misc/socket.cc:863 -> 3
+a0023:265433:282136 [0] NCCL INFO misc/socket.cc:64 -> 3
+a0023:265433:282136 [0] NCCL INFO misc/socket.cc:81 -> 3
+a0023:265433:282136 [0] NCCL INFO misc/socket.cc:863 -> 3
+a0023:265433:265516 [0] NCCL INFO misc/socket.cc:915 -> 3
+a0023:265433:282136 [0] NCCL INFO misc/socket.cc:64 -> 3
+a0023:265433:282136 [0] NCCL INFO misc/socket.cc:81 -> 3
+a0023:265433:282136 [0] NCCL INFO misc/socket.cc:863 -> 3
+a0023:265433:282136 [0] NCCL INFO misc/socket.cc:64 -> 3
+a0023:265433:282136 [0] NCCL INFO misc/socket.cc:81 -> 3
+a0023:265433:282136 [0] NCCL INFO misc/socket.cc:863 -> 3
+a0023:265436:265515 [3] NCCL INFO misc/socket.cc:915 -> 3
+
+[2025-11-02 03:38:18] a0003:258591:275366 [1] misc/strongstream.cc:403 NCCL WARN Cuda failure 'device-side assert triggered'
+
+[2025-11-02 03:38:18] a0003:258591:275366 [1] init.cc:2024 NCCL WARN commDestroySync: comm 0x560f8be1caa0 rank 1 sync hostStream error 1
+
+
+[2025-11-02 03:38:18] a0003:258591:275366 [1] misc/strongstream.cc:403 NCCL WARN Cuda failure 'device-side assert triggered'
+
+[2025-11-02 03:38:18] a0003:258591:275366 [1] init.cc:2027 NCCL WARN commDestroySync: comm 0x560f8be1caa0 rank 1 sync deviceStream error 1
+
+a0003:258591:275366 [1] NCCL INFO misc/socket.cc:64 -> 3
+a0003:258591:275366 [1] NCCL INFO misc/socket.cc:81 -> 3
+a0003:258591:275366 [1] NCCL INFO misc/socket.cc:863 -> 3
+a0003:258590:258665 [0] NCCL INFO misc/socket.cc:915 -> 3
+a0003:258591:258668 [1] NCCL INFO misc/socket.cc:915 -> 3
+a0003:258591:275366 [1] NCCL INFO misc/socket.cc:64 -> 3
+a0003:258591:275366 [1] NCCL INFO misc/socket.cc:81 -> 3
+a0003:258591:275366 [1] NCCL INFO misc/socket.cc:863 -> 3
+a0003:258591:275366 [1] NCCL INFO misc/socket.cc:64 -> 3
+a0003:258591:275366 [1] NCCL INFO misc/socket.cc:81 -> 3
+a0003:258591:275366 [1] NCCL INFO misc/socket.cc:863 -> 3
+a0003:258591:275366 [1] NCCL INFO misc/socket.cc:64 -> 3
+a0003:258591:275366 [1] NCCL INFO misc/socket.cc:81 -> 3
+a0003:258591:275366 [1] NCCL INFO misc/socket.cc:863 -> 3
+a0003:258592:258666 [2] NCCL INFO misc/socket.cc:915 -> 3
+
+[2025-11-02 03:38:18] a0003:258592:258666 [2] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258592:258666 [2] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258592:258666 [2] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258592:258666 [2] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258592:258666 [2] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258592:258666 [2] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258592:258666 [2] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258592:258666 [2] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258592:258666 [2] include/alloc.h:125 NCCL WARN Cuda failure 'device-side assert triggered'
+a0003:258592:258666 [2] NCCL INFO transport/net.cc:1079 -> 1
+a0003:258592:258666 [2] NCCL INFO proxy.cc:1047 -> 1
+a0003:258592:258666 [2] NCCL INFO proxy.cc:1059 -> 1
+
+[2025-11-02 03:38:18] a0003:258592:275362 [2] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258592:275362 [2] NCCL INFO include/alloc.h:386 -> 1
+a0003:258592:275362 [2] NCCL INFO transport/p2p.cc:580 -> 1
+a0003:258592:275362 [2] NCCL INFO channel.cc:161 -> 1
+a0003:258592:275362 [2] NCCL INFO init.cc:223 -> 1
+a0003:258592:275362 [2] NCCL INFO init.cc:2060 -> 1
+
+[2025-11-02 03:38:18] a0003:258592:275362 [2] init.cc:2149 NCCL WARN commReclaim: cleanup comm 0x55789418aa00 rank 2 failed in destroy/abort, error 1
+
+[2025-11-02 03:38:18] a0023:265435:282138 [2] misc/strongstream.cc:403 NCCL WARN Cuda failure 'device-side assert triggered'
+
+[2025-11-02 03:38:18] a0023:265435:282138 [2] init.cc:2024 NCCL WARN commDestroySync: comm 0x55a856662840 rank 6 sync hostStream error 1
+
+
+[2025-11-02 03:38:18] a0023:265435:282138 [2] misc/strongstream.cc:403 NCCL WARN Cuda failure 'device-side assert triggered'
+
+[2025-11-02 03:38:18] a0023:265435:282138 [2] init.cc:2027 NCCL WARN commDestroySync: comm 0x55a856662840 rank 6 sync deviceStream error 1
+
+a0023:265435:282138 [2] NCCL INFO misc/socket.cc:64 -> 3
+a0023:265435:282138 [2] NCCL INFO misc/socket.cc:81 -> 3
+a0023:265435:282138 [2] NCCL INFO misc/socket.cc:863 -> 3
+a0023:265433:265516 [0] NCCL INFO misc/socket.cc:915 -> 3
+a0023:265435:282138 [2] NCCL INFO misc/socket.cc:64 -> 3
+a0023:265435:282138 [2] NCCL INFO misc/socket.cc:81 -> 3
+a0023:265435:282138 [2] NCCL INFO misc/socket.cc:863 -> 3
+a0023:265435:282138 [2] NCCL INFO misc/socket.cc:64 -> 3
+a0023:265435:282138 [2] NCCL INFO misc/socket.cc:81 -> 3
+a0023:265435:282138 [2] NCCL INFO misc/socket.cc:863 -> 3
+a0023:265435:265517 [2] NCCL INFO misc/socket.cc:915 -> 3
+
+[2025-11-02 03:38:18] a0003:258593:275376 [3] misc/strongstream.cc:403 NCCL WARN Cuda failure 'device-side assert triggered'
+
+[2025-11-02 03:38:18] a0003:258593:275376 [3] init.cc:2024 NCCL WARN commDestroySync: comm 0x55708540ef90 rank 3 sync hostStream error 1
+
+
+[2025-11-02 03:38:18] a0003:258593:275376 [3] misc/strongstream.cc:403 NCCL WARN Cuda failure 'device-side assert triggered'
+
+[2025-11-02 03:38:18] a0003:258593:275376 [3] init.cc:2027 NCCL WARN commDestroySync: comm 0x55708540ef90 rank 3 sync deviceStream error 1
+
+a0003:258593:275376 [3] NCCL INFO misc/socket.cc:64 -> 3
+a0003:258593:275376 [3] NCCL INFO misc/socket.cc:81 -> 3
+a0003:258593:275376 [3] NCCL INFO misc/socket.cc:863 -> 3
+a0003:258593:275376 [3] NCCL INFO misc/socket.cc:64 -> 3
+a0003:258593:275376 [3] NCCL INFO misc/socket.cc:81 -> 3
+a0003:258590:258665 [0] NCCL INFO misc/socket.cc:915 -> 3
+a0003:258593:275376 [3] NCCL INFO misc/socket.cc:863 -> 3
+a0003:258591:258668 [1] NCCL INFO misc/socket.cc:915 -> 3
+a0003:258593:275376 [3] NCCL INFO misc/socket.cc:64 -> 3
+a0003:258593:275376 [3] NCCL INFO misc/socket.cc:81 -> 3
+a0003:258593:275376 [3] NCCL INFO misc/socket.cc:863 -> 3
+a0003:258593:258663 [3] NCCL INFO misc/socket.cc:915 -> 3
+
+[2025-11-02 03:38:18] a0003:258590:258665 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258590:258665 [0] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258590:258665 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258590:258665 [0] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258590:258665 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258590:258665 [0] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258590:258665 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258590:258665 [0] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258590:258665 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258590:258665 [0] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258590:258665 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258590:258665 [0] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258590:258665 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258590:258665 [0] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258590:258665 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258590:258665 [0] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258590:258665 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258590:258665 [0] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258590:258665 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258590:258665 [0] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258590:258665 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258590:258665 [0] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258590:258665 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258590:258665 [0] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258591:258668 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258591:258668 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258591:258668 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258591:258668 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258591:258668 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258591:258668 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258591:258668 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258591:258668 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258591:258668 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258591:258668 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258591:258668 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258591:258668 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258591:258668 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258591:258668 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258591:258668 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258591:258668 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258591:258668 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258591:258668 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258591:258668 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258591:258668 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258591:258668 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258591:258668 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258591:258668 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258591:258668 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258591:258668 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258591:258668 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258591:258668 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258591:258668 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258591:258668 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258591:258668 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258591:258668 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258591:258668 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:18] a0003:258590:275364 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258590:275364 [0] NCCL INFO include/alloc.h:386 -> 1
+a0003:258590:275364 [0] NCCL INFO transport/p2p.cc:602 -> 1
+a0003:258590:275364 [0] NCCL INFO channel.cc:162 -> 1
+a0003:258590:275364 [0] NCCL INFO init.cc:223 -> 1
+a0003:258590:275364 [0] NCCL INFO init.cc:2060 -> 1
+
+[2025-11-02 03:38:18] a0003:258590:275364 [0] init.cc:2149 NCCL WARN commReclaim: cleanup comm 0x5570723011f0 rank 0 failed in destroy/abort, error 1
+
+[2025-11-02 03:38:18] a0003:258591:258668 [1] include/alloc.h:125 NCCL WARN Cuda failure 'device-side assert triggered'
+a0003:258591:258668 [1] NCCL INFO transport/net.cc:1035 -> 1
+a0003:258591:258668 [1] NCCL INFO proxy.cc:1043 -> 1
+a0003:258591:258668 [1] NCCL INFO proxy.cc:1059 -> 1
+
+[2025-11-02 03:38:18] a0003:258591:275366 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258591:275366 [1] NCCL INFO include/alloc.h:386 -> 1
+a0003:258591:275366 [1] NCCL INFO transport/p2p.cc:580 -> 1
+a0003:258591:275366 [1] NCCL INFO channel.cc:161 -> 1
+a0003:258591:275366 [1] NCCL INFO init.cc:223 -> 1
+a0003:258591:275366 [1] NCCL INFO init.cc:2060 -> 1
+
+[2025-11-02 03:38:18] a0003:258591:275366 [1] init.cc:2149 NCCL WARN commReclaim: cleanup comm 0x560f8be1caa0 rank 1 failed in destroy/abort, error 1
+
+[2025-11-02 03:38:19] a0023:265434:282140 [1] misc/strongstream.cc:403 NCCL WARN Cuda failure 'device-side assert triggered'
+
+[2025-11-02 03:38:19] a0023:265434:282140 [1] init.cc:2024 NCCL WARN commDestroySync: comm 0x5630bacdcc20 rank 5 sync hostStream error 1
+
+
+[2025-11-02 03:38:19] a0023:265434:282140 [1] misc/strongstream.cc:403 NCCL WARN Cuda failure 'device-side assert triggered'
+
+[2025-11-02 03:38:19] a0023:265434:282140 [1] init.cc:2027 NCCL WARN commDestroySync: comm 0x5630bacdcc20 rank 5 sync deviceStream error 1
+
+a0023:265434:282140 [1] NCCL INFO misc/socket.cc:64 -> 3
+a0023:265434:282140 [1] NCCL INFO misc/socket.cc:81 -> 3
+a0023:265434:282140 [1] NCCL INFO misc/socket.cc:863 -> 3
+a0023:265433:265516 [0] NCCL INFO misc/socket.cc:915 -> 3
+a0023:265434:282140 [1] NCCL INFO misc/socket.cc:64 -> 3
+a0023:265434:282140 [1] NCCL INFO misc/socket.cc:81 -> 3
+a0023:265434:282140 [1] NCCL INFO misc/socket.cc:863 -> 3
+a0023:265434:265514 [1] NCCL INFO misc/socket.cc:915 -> 3
+a0023:265434:282140 [1] NCCL INFO misc/socket.cc:64 -> 3
+a0023:265434:282140 [1] NCCL INFO misc/socket.cc:81 -> 3
+a0023:265434:282140 [1] NCCL INFO misc/socket.cc:863 -> 3
+
+[2025-11-02 03:38:19] a0023:265433:265516 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265433:265516 [0] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265433:265516 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265435:265517 [2] NCCL INFO misc/socket.cc:915 -> 3
+a0023:265433:265516 [0] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265433:265516 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265434:282140 [1] NCCL INFO misc/socket.cc:64 -> 3
+a0023:265433:265516 [0] NCCL INFO include/alloc.h:386 -> 1
+a0023:265434:282140 [1] NCCL INFO misc/socket.cc:81 -> 3
+a0023:265434:282140 [1] NCCL INFO misc/socket.cc:863 -> 3
+
+[2025-11-02 03:38:19] a0023:265433:265516 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265433:265516 [0] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265433:265516 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265433:265516 [0] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265433:265516 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265433:265516 [0] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265433:265516 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265433:265516 [0] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265433:265516 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265433:265516 [0] NCCL INFO include/alloc.h:386 -> 1
+a0023:265436:265515 [3] NCCL INFO misc/socket.cc:915 -> 3
+
+[2025-11-02 03:38:19] a0023:265433:265516 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265433:265516 [0] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265433:265516 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265433:265516 [0] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265433:265516 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265433:265516 [0] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265433:265516 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265433:265516 [0] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265435:265517 [2] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265435:265517 [2] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265435:265517 [2] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265435:265517 [2] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265435:265517 [2] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265435:265517 [2] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265435:265517 [2] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265435:265517 [2] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265433:282136 [0] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265433:282136 [0] NCCL INFO include/alloc.h:386 -> 1
+a0023:265433:282136 [0] NCCL INFO transport/p2p.cc:602 -> 1
+a0023:265433:282136 [0] NCCL INFO channel.cc:162 -> 1
+a0023:265433:282136 [0] NCCL INFO init.cc:223 -> 1
+a0023:265433:282136 [0] NCCL INFO init.cc:2060 -> 1
+
+[2025-11-02 03:38:19] a0023:265433:282136 [0] init.cc:2149 NCCL WARN commReclaim: cleanup comm 0x55ed6e5258a0 rank 4 failed in destroy/abort, error 1
+
+[2025-11-02 03:38:19] a0023:265435:265517 [2] include/alloc.h:125 NCCL WARN Cuda failure 'device-side assert triggered'
+a0023:265435:265517 [2] NCCL INFO transport/net.cc:1079 -> 1
+a0023:265435:265517 [2] NCCL INFO proxy.cc:1047 -> 1
+a0023:265435:265517 [2] NCCL INFO proxy.cc:1059 -> 1
+
+[2025-11-02 03:38:19] a0023:265436:265515 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265436:265515 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265436:265515 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265436:265515 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265436:265515 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265436:265515 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265436:265515 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265436:265515 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265436:265515 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265436:265515 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265436:265515 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265436:265515 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265436:265515 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265436:265515 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265436:265515 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265436:265515 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265436:265515 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265436:265515 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265436:265515 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265436:265515 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265436:265515 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265436:265515 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265436:265515 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265436:265515 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265436:265515 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265436:265515 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265436:265515 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265436:265515 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265436:265515 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265436:265515 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265436:265515 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265436:265515 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265436:265515 [3] include/alloc.h:125 NCCL WARN Cuda failure 'device-side assert triggered'
+a0023:265436:265515 [3] NCCL INFO transport/net.cc:1035 -> 1
+a0023:265436:265515 [3] NCCL INFO proxy.cc:1043 -> 1
+a0023:265436:265515 [3] NCCL INFO proxy.cc:1059 -> 1
+
+[2025-11-02 03:38:19] a0023:265435:282138 [2] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265435:282138 [2] NCCL INFO include/alloc.h:386 -> 1
+a0023:265435:282138 [2] NCCL INFO transport/p2p.cc:580 -> 1
+a0023:265435:282138 [2] NCCL INFO channel.cc:161 -> 1
+a0023:265435:282138 [2] NCCL INFO init.cc:223 -> 1
+a0023:265435:282138 [2] NCCL INFO init.cc:2060 -> 1
+
+[2025-11-02 03:38:19] a0023:265435:282138 [2] init.cc:2149 NCCL WARN commReclaim: cleanup comm 0x55a856662840 rank 6 failed in destroy/abort, error 1
+
+[2025-11-02 03:38:19] a0023:265436:282134 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265436:282134 [3] NCCL INFO include/alloc.h:386 -> 1
+a0023:265436:282134 [3] NCCL INFO transport/p2p.cc:580 -> 1
+a0023:265436:282134 [3] NCCL INFO channel.cc:161 -> 1
+a0023:265436:282134 [3] NCCL INFO init.cc:223 -> 1
+a0023:265436:282134 [3] NCCL INFO init.cc:2060 -> 1
+
+[2025-11-02 03:38:19] a0023:265436:282134 [3] init.cc:2149 NCCL WARN commReclaim: cleanup comm 0x56157f4cfb00 rank 7 failed in destroy/abort, error 1
+
+[2025-11-02 03:38:19] a0003:258593:258663 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258593:258663 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0003:258593:258663 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258593:258663 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0003:258593:258663 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258593:258663 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0003:258593:258663 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258593:258663 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0003:258593:258663 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258593:258663 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0003:258593:258663 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258593:258663 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0003:258593:258663 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258593:258663 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0003:258593:258663 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258593:258663 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0003:258593:258663 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258593:258663 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0003:258593:258663 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258593:258663 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0003:258593:258663 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258593:258663 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0003:258593:258663 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258593:258663 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0003:258593:258663 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258593:258663 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0003:258593:258663 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258593:258663 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0003:258593:258663 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258593:258663 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0003:258593:258663 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258593:258663 [3] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0003:258593:258663 [3] include/alloc.h:125 NCCL WARN Cuda failure 'device-side assert triggered'
+a0003:258593:258663 [3] NCCL INFO transport/net.cc:1035 -> 1
+a0003:258593:258663 [3] NCCL INFO proxy.cc:1043 -> 1
+a0003:258593:258663 [3] NCCL INFO proxy.cc:1059 -> 1
+
+[2025-11-02 03:38:19] a0003:258593:275376 [3] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0003:258593:275376 [3] NCCL INFO include/alloc.h:386 -> 1
+a0003:258593:275376 [3] NCCL INFO transport/p2p.cc:580 -> 1
+a0003:258593:275376 [3] NCCL INFO channel.cc:161 -> 1
+a0003:258593:275376 [3] NCCL INFO init.cc:223 -> 1
+a0003:258593:275376 [3] NCCL INFO init.cc:2060 -> 1
+
+[2025-11-02 03:38:19] a0003:258593:275376 [3] init.cc:2149 NCCL WARN commReclaim: cleanup comm 0x55708540ef90 rank 3 failed in destroy/abort, error 1
+
+[2025-11-02 03:38:19] a0023:265434:265514 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265434:265514 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265434:265514 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265434:265514 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265434:265514 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265434:265514 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265434:265514 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265434:265514 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265434:265514 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265434:265514 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265434:265514 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265434:265514 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265434:265514 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265434:265514 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265434:265514 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265434:265514 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265434:265514 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265434:265514 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265434:265514 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265434:265514 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265434:265514 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265434:265514 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265434:265514 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265434:265514 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265434:265514 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265434:265514 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265434:265514 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265434:265514 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265434:265514 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265434:265514 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265434:265514 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265434:265514 [1] NCCL INFO include/alloc.h:386 -> 1
+
+[2025-11-02 03:38:19] a0023:265434:265514 [1] include/alloc.h:125 NCCL WARN Cuda failure 'device-side assert triggered'
+a0023:265434:265514 [1] NCCL INFO transport/net.cc:1035 -> 1
+a0023:265434:265514 [1] NCCL INFO proxy.cc:1043 -> 1
+a0023:265434:265514 [1] NCCL INFO proxy.cc:1059 -> 1
+
+[2025-11-02 03:38:19] a0023:265434:282140 [1] include/alloc.h:250 NCCL WARN Cuda failure 710 'device-side assert triggered'
+a0023:265434:282140 [1] NCCL INFO include/alloc.h:386 -> 1
+a0023:265434:282140 [1] NCCL INFO transport/p2p.cc:580 -> 1
+a0023:265434:282140 [1] NCCL INFO channel.cc:161 -> 1
+a0023:265434:282140 [1] NCCL INFO init.cc:223 -> 1
+a0023:265434:282140 [1] NCCL INFO init.cc:2060 -> 1
+
+[2025-11-02 03:38:19] a0023:265434:282140 [1] init.cc:2149 NCCL WARN commReclaim: cleanup comm 0x5630bacdcc20 rank 5 failed in destroy/abort, error 1

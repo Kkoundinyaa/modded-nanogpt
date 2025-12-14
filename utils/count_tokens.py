@@ -6,6 +6,7 @@ Count total tokens for specified epochs in your dataset for training
 import argparse
 import numpy as np
 from pathlib import Path
+import os
 
 def main():
     ap = argparse.ArgumentParser(
@@ -32,6 +33,12 @@ def main():
     args = ap.parse_args()
 
     train_files = sorted(args.data_dir.glob("data_train_*.bin"))
+    ########################################################
+    # import os, glob
+    # train_files = sorted(glob.glob(os.path.join(str(args.data_dir), "train*.bin")))
+    # print("DEBUG: Searching pattern ->", os.path.join(str(args.data_dir), "train*.bin"))
+    # print("DEBUG: Found ->", train_files)
+    #########################################################
     if not train_files:
         print(f"No training files found in {args.data_dir}")
         return
@@ -42,7 +49,9 @@ def main():
             header = np.frombuffer(f.read(256 * 4), dtype=np.int32)
             num_tokens = int(header[2])
             total_tokens += num_tokens
-            print(f"{file.name}: {num_tokens:,} tokens")
+            # print(f"{file.name}: {num_tokens:,} tokens")
+            print(f"{os.path.basename(file)}: {num_tokens:,} tokens")
+
 
     total_tokens_all_epochs = total_tokens * args.epochs
     iterations = total_tokens_all_epochs / args.tokens_per_iter

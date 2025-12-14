@@ -321,17 +321,43 @@ class GPT(nn.Module):
 # -----------------------------------------------------------------------------
 # Our own simple Distributed Data Loader
 
+# def _load_data_shard(file: Path):
+#     header = torch.from_file(str(file), False, 256, dtype=torch.int32) # header is 256 int32
+#     assert header[0] == 20240520, "magic number mismatch in the data .bin file"
+#     assert header[1] == 1, "unsupported version"
+#     num_tokens = int(header[2]) # number of tokens (claimed)
+#     with file.open("rb", buffering=0) as f:
+#         tokens = torch.empty(num_tokens, dtype=torch.uint16, pin_memory=True) # avoid pin_memory copy by @YouJiacheng
+#         f.seek(256 * 4)
+#         nbytes = f.readinto(tokens.numpy()) # avoid bytes->array copy by @YouJiacheng
+#         assert nbytes == 2 * num_tokens, "number of tokens read does not match header"
+#     return tokens
+#########################################################################################
 def _load_data_shard(file: Path):
-    header = torch.from_file(str(file), False, 256, dtype=torch.int32) # header is 256 int32
-    assert header[0] == 20240520, "magic number mismatch in the data .bin file"
-    assert header[1] == 1, "unsupported version"
-    num_tokens = int(header[2]) # number of tokens (claimed)
+    # Try to read the 256-int32 header first
+    try:
+        header = torch.from_file(str(file), False, 256, dtype=torch.int32)
+        # If the file was built with a header (magic number 20240520), load as usual
+        if header[0].item() == 20240520:
+            assert header[1].item() == 1, "unsupported version"
+            num_tokens = int(header[2].item())  # number of tokens (claimed)
+            with file.open("rb", buffering=0) as f:
+                tokens = torch.empty(num_tokens, dtype=torch.uint16, pin_memory=True)
+                f.seek(256 * 4)
+                nbytes = f.readinto(tokens.numpy())
+                assert nbytes == 2 * num_tokens, "number of tokens read does not match header"
+            return tokens
+    except Exception:
+        pass  # fallback to headerless
+
+    # If no valid header, treat as flat uint16 token array (legacy format)
     with file.open("rb", buffering=0) as f:
-        tokens = torch.empty(num_tokens, dtype=torch.uint16, pin_memory=True) # avoid pin_memory copy by @YouJiacheng
-        f.seek(256 * 4)
-        nbytes = f.readinto(tokens.numpy()) # avoid bytes->array copy by @YouJiacheng
-        assert nbytes == 2 * num_tokens, "number of tokens read does not match header"
+        data = f.read()
+        tokens = torch.frombuffer(data, dtype=torch.uint16)
+    print(f"[WARN] {file.name}: headerless .bin detected (legacy format) -> {len(tokens)} tokens")
     return tokens
+###################################################################################################
+
 
 def distributed_data_generator(filename_pattern: str, batch_size: int, rank : int, world_size : int, seed: int = 0):
     files = sorted(Path(p) for p in glob_module.glob(filename_pattern))
